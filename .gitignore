@@ -1,0 +1,38 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.vs/
+*.suo
+*.user
+
+# Test data (optional - you can keep small samples)
+data/*.txt
+
+# Benchmark results (keep reports, ignore raw output)
+results_*.txt
+benchmark_results.txt
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*~
+
+# Python cache
+__pycache__/
+*.pyc
